@@ -1,0 +1,6 @@
+name: astrbot_plugin_dafeiyu_video
+display_name: 大肥鱼一起看视频
+desc: 主人私聊分享抖音视频或图文后，她先随口回一句，后台看完再主动跟他说反应；看视频时不耽误聊天。
+version: v0.2.4
+author: David Xu
+repo: https://github.com/DavidXu1209/astrbot_plugin_dafeiyu_video

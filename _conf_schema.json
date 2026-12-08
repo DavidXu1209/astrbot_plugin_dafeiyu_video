@@ -1,0 +1,32 @@
+{
+  "enabled": {
+    "type": "bool",
+    "description": "开启主人私聊抖音分享理解",
+    "default": true
+  },
+  "owner_qq": {
+    "type": "string",
+    "description": "允许分享的主人QQ，沿用已有主人身份",
+    "default": ""
+  },
+  "whisper_exe": {
+    "type": "string",
+    "description": "本地whisper-cli.exe路径",
+    "default": ""
+  },
+  "whisper_model": {
+    "type": "string",
+    "description": "本地ggml-tiny.bin路径",
+    "default": ""
+  },
+  "max_per_hour": {
+    "type": "int",
+    "description": "每小时最多读几条",
+    "default": 12
+  },
+  "persona_id": {
+    "type": "string",
+    "description": "看完后用哪个人设说话（留空跟随当前对话）",
+    "default": ""
+  }
+}
