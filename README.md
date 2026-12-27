@@ -1,5 +1,7 @@
 # 大肥鱼一起看视频
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Engine](https://img.shields.io/badge/Engine-AstrBot-green) ![Platform](https://img.shields.io/badge/Platform-QQ-lightgrey) ![Plugin](https://img.shields.io/badge/Plugin-Douyin-orange)
+
 主人在 QQ 私聊中直接发送抖音链接或完整分享文案即可。
 插件使用抖音网站发放的匿名 Cookie 读取公开视频，下载原始播放内容，采样全片及结尾画面，并以本地 whisper.cpp 识别中文台词。
 免费 GLM-4.6V-Flash 读取画面和台词，原聊天模型继续按现有人设自然接话；不向用户发送后台分析报告。
